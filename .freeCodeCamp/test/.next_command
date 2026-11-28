@@ -125,3 +125,4 @@ help test
 test help
 help test
 help
+./countdown.sh 10
