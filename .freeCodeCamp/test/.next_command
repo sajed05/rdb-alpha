@@ -42,3 +42,4 @@ echo hello bash
 ls --color=auto
 touch qyestonnaure
 touch questionnaire.sh
+rm qyestonnaure
