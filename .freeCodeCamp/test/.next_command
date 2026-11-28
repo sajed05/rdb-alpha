@@ -242,3 +242,5 @@ help let
 (( I++ ))
 (( I+10 ))
 (( I+=10 ))
+echo I
+echo $I
