@@ -126,3 +126,4 @@ test help
 help test
 help
 ./countdown.sh 10
+./countdown.sh 10
