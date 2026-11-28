@@ -136,3 +136,4 @@ cd /bin
 ls --color=auto
 cat sleep
 man sleep
+sleep 3
