@@ -234,3 +234,4 @@ RANDOM 5
 I=0
 echo I
 echo $I
+(( I++ ))
