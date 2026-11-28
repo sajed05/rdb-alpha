@@ -93,3 +93,7 @@ help test
 ./countdown.sh 4
 ./countdown.sh 4
 [[ 4 -le 5 ]]
+[[ 6 -le 5 ]]
+echo $?
+[[ 4 -le 5 ]]
+echo $?
