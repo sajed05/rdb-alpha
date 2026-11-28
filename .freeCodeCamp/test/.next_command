@@ -423,3 +423,5 @@ __vsc_prompt_cmd_original
 ./fortune.sh
 help [[ expression ]]
 [[ hello == hello ]]
+[[ hello == word ]]
+[[ hello == world ]]
