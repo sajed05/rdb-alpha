@@ -130,3 +130,9 @@ help
 help
 ls --color=auto /
 ls --color=auto /bin
+ls --color=auto /bin/sleep
+cd /bin/sleep
+cd /bin
+ls --color=auto
+cat sleep
+man sleep
