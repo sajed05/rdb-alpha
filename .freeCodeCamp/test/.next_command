@@ -68,3 +68,5 @@ man echo
 touch countdown.sh
 chmod +x countdown.sh
 bash countdown.sh
+bash countdown.sh
+./countdown.sh
