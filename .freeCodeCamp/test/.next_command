@@ -222,3 +222,4 @@ printenv
 echo LANG
 echo -e LANG
 echo $LANG
+declare -p
