@@ -244,3 +244,5 @@ help let
 (( I+=10 ))
 echo I
 echo $I
+I=11
+$(( I+4 ))
