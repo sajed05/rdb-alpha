@@ -48,3 +48,5 @@ bash questionnaire.sh
 which bash
 ./questionnaire.sh
 ls --color=auto -l
+chmod +x questionnaire
+chmod +x questionnaire.sh
