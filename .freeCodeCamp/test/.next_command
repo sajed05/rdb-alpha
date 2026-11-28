@@ -247,3 +247,5 @@ echo $I
 I=11
 $(( I+4 ))
 echo $(( I+4 ))
+echo I
+echo $I
