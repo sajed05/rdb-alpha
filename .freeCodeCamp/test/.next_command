@@ -227,3 +227,5 @@ echo $RANDOM
 echo $RANDOM
 echo $RANDOM 5
 RANDOM 5
+./bingo.sh
+./bingo.sh
