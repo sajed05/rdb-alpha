@@ -44,3 +44,4 @@ touch qyestonnaure
 touch questionnaire.sh
 rm qyestonnaure
 sh questionnaire.sh
+bash questionnaire.sh
