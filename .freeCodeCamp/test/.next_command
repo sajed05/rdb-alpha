@@ -224,3 +224,6 @@ echo -e LANG
 echo $LANG
 declare -p
 echo $RANDOM
+echo $RANDOM
+echo $RANDOM 5
+RANDOM 5
