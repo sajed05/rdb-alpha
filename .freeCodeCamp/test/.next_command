@@ -200,3 +200,9 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 help
 help
 help while
+./countdown.sh 2
+./countdown.sh 2
+./countdown.sh 2
+./countdown.sh 2
+./countdown.sh 2
+./countdown.sh 2
