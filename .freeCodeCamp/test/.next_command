@@ -260,3 +260,5 @@ declare -p J
 __vsc_prompt_cmd_original
 declare -p Random
 declare -p RANDOM
+declare -p RANDOM
+echo $(( RANDOM % 75 ))
