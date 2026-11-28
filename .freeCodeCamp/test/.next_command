@@ -137,3 +137,8 @@ ls --color=auto
 cat sleep
 man sleep
 sleep 3
+sleep 3
+1
+2
+3
+man sleep
