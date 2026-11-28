@@ -104,3 +104,9 @@ echo $?
 [[ 10 -lt 5 ]]
 [[ 10 -ne 5 ]]
 bad_command
+__vsc_prompt_cmd_original
+ls --color=auto
+ls --color=auto bad_command
+[[ 10 -ne 5 ]]
+bad_command
+ls --color=auto
