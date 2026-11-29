@@ -4,8 +4,11 @@ echo -e '\n~~ Fortune Teller ~~\n'
 RESPONSES=("Yes" "No" "Maybe" "Outlook good" "Don't count on it" "Ask again later")
 N=$(( RANDOM%6 ))
 GET_FORTUNE(){
+if [[ ! $1 ]]
+then
 echo Ask a yes or no question:
 read QUESTION
+fi
 }
 until [[ $QUESTION =~ \?$ ]]
 do
